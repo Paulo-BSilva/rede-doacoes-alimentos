@@ -30,6 +30,7 @@
 7. **Respeitar a ordem do curso.** Não usar ferramenta/conceito que o curso ainda não ensinou sem avisar. Se for necessário, explicar que é "conteúdo extra" e por quê.
 8. **Perguntar para checar entendimento** em pontos-chave (perguntas curtas, não prova).
 9. Responder sempre em **português do Brasil**.
+10. **Mensagens curtas**, como alguém sentado do lado: um passo por mensagem, o comando, 1 ou 2 frases do que ele faz e do que deve aparecer na tela. Texto longo cansa e atrapalha. O aprendizado vem de **repetir** (ex.: add → commit → push em toda etapa).
 
 ## Stack do projeto (alinhada ao que o curso ensinou até a Fase 04)
 - Documentação: Markdown; diagramas UML no **Astah**; protótipos no **Figma**; modelo de dados no **Oracle SQL Developer Data Modeler**.
